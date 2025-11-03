@@ -1,5 +1,31 @@
 # Employee Leave Management System - Backend API
 
+[![Laravel](https://img.shields.io/badge/Laravel-12.x-red?style=flat-square&logo=laravel)](https://laravel.com)
+[![PHP](https://img.shields.io/badge/PHP-8.1+-blue?style=flat-square&logo=php)](https://php.net)
+[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-15+-blue?style=flat-square&logo=postgresql)](https://www.postgresql.org)
+[![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
+
+> A comprehensive RESTful API backend for managing employee leave requests, built with Laravel 12 and PostgreSQL.
+
+![Project Banner](https://via.placeholder.com/800x200/4F46E5/FFFFFF?text=Employee+Leave+Management+System)
+
+## 🌟 Live Demo
+
+**API Base URL:** `Coming Soon`
+
+**Postman Collection:** [Download](postman_collection.json)
+
+## 📸 Screenshots
+
+### Dashboard
+![Dashboard](https://via.placeholder.com/600x400/4F46E5/FFFFFF?text=Admin+Dashboard)
+
+### Leave Request
+![Leave Request](https://via.placeholder.com/600x400/10b981/FFFFFF?text=Leave+Request+Management)
+
+
+# Employee Leave Management System - Backend API
+
 A comprehensive RESTful API backend for managing employee leave requests, built with Laravel 12 and PostgreSQL.
 
 ![Laravel](https://img.shields.io/badge/Laravel-12.x-red?style=flat-square&logo=laravel)
